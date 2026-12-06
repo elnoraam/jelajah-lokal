@@ -1,0 +1,9 @@
+{
+  "build": {
+    "release": {
+      "distribution": "internal",
+      "environment": "production",
+      "android": { "buildType": "apk" }
+    }
+  }
+}
